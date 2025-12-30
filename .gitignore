@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# venv/conda
+.venv/
+venv/
+env/
+environment/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs & temp
+*.log
+*.tmp
+tmp/
+temp/
+output/
+outputs/
+runs/
+logs/
+
+# Model weights / large binaries (按需)
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.npz
+*.npy
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
